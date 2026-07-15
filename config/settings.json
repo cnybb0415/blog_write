@@ -1,0 +1,24 @@
+{
+  "naver_api": {
+    "endpoint": "https://openapi.naver.com/v1/search/blog.json",
+    "display_per_keyword": 100,
+    "sort": "sim",
+    "request_delay_seconds": 0.5
+  },
+  "blog_stats_crawl": {
+    "min_delay_seconds": 1.5,
+    "max_delay_seconds": 3.0,
+    "headless": true,
+    "timeout_ms": 15000,
+    "candidate_multiplier": 2
+  },
+  "scoring_weights": {
+    "today_visitors": 0.4,
+    "total_visitors": 0.3,
+    "neighbor_count": 0.2,
+    "exposure_count": 0.1
+  },
+  "pipeline": {
+    "run_frequency": "weekly"
+  }
+}
